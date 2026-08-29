@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Careers · Shark Studios</title>
+  <meta name="description" content="Join the Shark Studios team. We're hiring creative engineers, designers, and specialists.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="shortcut icon" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Page Load Curtain Transition -->
+  <div class="page-loader" id="pageLoader" aria-hidden="true">
+    <div class="loader-inner">
+      <div class="loader-mark">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M2 12C6 6 12 4 22 8C18 10 18 14 22 16C12 20 6 18 2 12Z" fill="#4fb89e" />
+        </svg>
+      </div>
+      <div class="loader-line"><div class="loader-progress"></div></div>
+    </div>
+  </div>
+
+  <!-- Subtle ambient background lighting -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+    <div class="ambient-orb orb-3"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <!-- Header & Navigation -->
+  <header id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="brand-mark" aria-label="Shark Studios Home">
+        <div class="brand-icon-wrap">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M2 12C6 6 12 4 22 8C18 10 18 14 22 16C12 20 6 18 2 12Z" fill="currentColor" />
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name serif">Shark Studios</span>
+          <span class="brand-tag">Creative · Digital · Growth</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="index.html#services">Services</a>
+        <a href="index.html#workflow">Workflow</a>
+        <a href="index.html#work">Work</a>
+        <a href="index.html#reviews">Reviews</a>
+        <a href="careers.html" class="active">Careers</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="index.html#contact" class="btn-secondary">Hire us</a>
+        <a href="https://cal.com/shariq-qayyum-84gdpp/30min" target="_blank" rel="noopener noreferrer"
+          class="btn-primary">Book a call <span class="btn-arrow">→</span></a>
+      </div>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false"
+        aria-controls="mobileNav">
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+    <div class="mobile-nav-backdrop" id="mobileNavBackdrop"></div>
+    <div class="mobile-nav-inner">
+      <div class="mobile-nav-links">
+        <a href="index.html#services" class="mobile-nav-link"><span class="nav-num">01</span>Services</a>
+        <a href="index.html#workflow" class="mobile-nav-link"><span class="nav-num">02</span>Workflow</a>
+        <a href="index.html#work" class="mobile-nav-link"><span class="nav-num">03</span>Work</a>
+        <a href="index.html#reviews" class="mobile-nav-link"><span class="nav-num">04</span>Reviews</a>
+        <a href="careers.html" class="mobile-nav-link"><span class="nav-num">05</span>Careers</a>
+      </div>
+      <div class="mobile-nav-actions">
+        <a href="index.html#contact" class="btn-secondary">Hire us</a>
+        <a href="https://cal.com/shariq-qayyum-84gdpp/30min" target="_blank" rel="noopener noreferrer"
+          class="btn-primary">Book a call <span class="btn-arrow">→</span></a>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero wrap careers-hero">
+      <div class="hero-content">
+        <h1 class="hero-headline serif">
+          <span class="line-mask"><span class="line-inner line-1">Think differently.</span></span>
+          <span class="line-mask"><span class="line-inner line-2">Build with us.</span></span>
+        </h1>
+
+        <div class="hero-sub hero-animated-item">
+          <p>We are a growing team of engineers, designers, and creative professionals dedicated to building meaningful
+            digital products. We seek talented individuals passionate about their craft who want to develop their skills
+            alongside like-minded professionals who share your commitment to excellence.</p>
+          <div class="hero-actions">
+            <a href="#positions" class="btn-primary">See open positions <span class="btn-arrow">↓</span></a>
+            <a href="mailto:careers@sharkstudios.io" class="btn-secondary">Email us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 · Why Shark Studios -->
+    <section id="why" class="section-pad wrap">
+      <div class="sec-head reveal">
+        <div>
+          <span class="sec-badge">01 Why Shark Studios</span>
+          <h2 class="sec-title serif">Why work with us?</h2>
+        </div>
+        <p class="sec-note">We build an environment where autonomy, craft, and cross-functional mastery take center stage.</p>
+      </div>
+
+      <div class="bento-grid bento-2col stagger-grid">
+        <!-- Item 1 -->
+        <div class="service-card stagger-card">
+          <div class="card-inner">
+            <div class="card-top">
+              <div class="card-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                </svg>
+              </div>
+            </div>
+            <div class="card-main">
+              <h3 class="card-title serif">Wear many hats</h3>
+              <p class="card-desc">We eliminate departmental silos and encourage cross-disciplinary collaboration. Designers work alongside engineers and vice versa, creating an environment where continuous learning and professional growth occur naturally.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="service-card stagger-card">
+          <div class="card-inner">
+            <div class="card-top">
+              <div class="card-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"/>
+                  <polyline points="12 6 12 12 14 14"/>
+                </svg>
+              </div>
+            </div>
+            <div class="card-main">
+              <h3 class="card-title serif">Full ownership</h3>
+              <p class="card-desc">You are empowered to contribute meaningfully to every project. You will have input on strategy, design decisions, and project direction. Your ideas and perspectives directly influence the work we create.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="service-card stagger-card">
+          <div class="card-inner">
+            <div class="card-top">
+              <div class="card-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                  <circle cx="12" cy="12" r="3"/>
+                </svg>
+              </div>
+            </div>
+            <div class="card-main">
+              <h3 class="card-title serif">Client-facing work</h3>
+              <p class="card-desc">You will participate in weekly demonstrations and receive direct feedback from clients and end users. You will see your work deployed to production users quickly, providing immediate validation of your contributions.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="service-card stagger-card">
+          <div class="card-inner">
+            <div class="card-top">
+              <div class="card-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
+                  <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+                </svg>
+              </div>
+            </div>
+            <div class="card-main">
+              <h3 class="card-title serif">Flexible setup</h3>
+              <p class="card-desc">We operate with a remote-first culture that enables you to work from your preferred location. We evaluate success based on deliverables and impact rather than office presence.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 · Open Positions & Application -->
+    <section id="positions" class="section-pad wrap">
+      <div class="sec-head reveal">
+        <div>
+          <span class="sec-badge">02 Open Roles</span>
+          <h2 class="sec-title serif">We're looking for talented people.</h2>
+        </div>
+        <p class="sec-note">Explore our currently available opportunities to work with high-growth companies.</p>
+      </div>
+
+      <div class="job-list stagger-grid">
+        <!-- Role 1 -->
+        <div class="job-card stagger-card">
+          <div class="job-info">
+            <div class="job-header-row">
+              <h3 class="serif">Full-stack Engineer</h3>
+              <span class="job-tag">Remote</span>
+            </div>
+            <p class="job-desc">You bring three or more years of professional experience developing web applications. You have demonstrated expertise in technologies such as React and Node.js, with a proven track record of shipping production-ready software across the full technology stack.</p>
+          </div>
+        </div>
+
+        <!-- Role 2 -->
+        <div class="job-card stagger-card">
+          <div class="job-info">
+            <div class="job-header-row">
+              <h3 class="serif">Product Designer</h3>
+              <span class="job-tag">Remote</span>
+            </div>
+            <p class="job-desc">You have significant experience managing products from initial concept through successful launch. You demonstrate strong systems thinking, maintain rapid iteration cycles, and genuinely value comprehensive user feedback in your design process.</p>
+          </div>
+        </div>
+
+        <!-- Role 3 -->
+        <div class="job-card stagger-card">
+          <div class="job-info">
+            <div class="job-header-row">
+              <h3 class="serif">Video Editor / Motion Designer</h3>
+              <span class="job-tag">Remote</span>
+            </div>
+            <p class="job-desc">You possess advanced proficiency with Adobe Suite or DaVinci Resolve. You create professionally polished, highly engaging content optimized for web and social media platforms. You demonstrate exceptional timing and pacing that captures and maintains audience attention.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Application Form -->
+      <div class="application-section reveal">
+        <div class="contact-container" style="grid-template-columns: 1fr;">
+          <div>
+            <span class="sec-badge">Application</span>
+            <h3 class="serif" style="font-size: clamp(1.6rem, 3vw, 2.2rem); margin-top: 10px; margin-bottom: 8px;">Apply now</h3>
+            <p style="color: var(--text-secondary); margin-bottom: 32px; font-size: 0.95rem;">Fill out the form below to submit your application. We review every submission personally.</p>
+
+            <form class="inquiry-form" action="https://formspree.io/f/mbgrgzlo" method="POST">
+              <div class="form-row">
+                <div class="field-group">
+                  <label class="field-label" for="name">Full Name</label>
+                  <input class="form-input" id="name" name="name" type="text" placeholder="Your name" required>
+                </div>
+                <div class="field-group">
+                  <label class="field-label" for="email">Email Address</label>
+                  <input class="form-input" id="email" name="email" type="email" placeholder="your.email@example.com" required>
+                </div>
+              </div>
+
+              <div class="field-group">
+                <label class="field-label" for="position">Position You're Applying For</label>
+                <select class="form-select" id="position" name="position" required>
+                  <option value="">Select a position</option>
+                  <option value="Full-stack Engineer">Full-stack Engineer</option>
+                  <option value="Product Designer">Product Designer</option>
+                  <option value="Video Editor / Motion Designer">Video Editor / Motion Designer</option>
+                </select>
+              </div>
+
+              <div class="form-row">
+                <div class="field-group">
+                  <label class="field-label" for="portfolio">Portfolio / Website URL</label>
+                  <input class="form-input" id="portfolio" name="portfolio" type="url" placeholder="https://yourportfolio.com">
+                </div>
+                <div class="field-group">
+                  <label class="field-label" for="resume">Resume URL or LinkedIn</label>
+                  <input class="form-input" id="resume" name="resume" type="url" placeholder="https://linkedin.com/in/yourprofile" required>
+                </div>
+              </div>
+
+              <div class="field-group">
+                <label class="field-label" for="message">Tell us about yourself</label>
+                <textarea class="form-textarea" id="message" name="message" rows="4" placeholder="Share your background and what excites you about working at Shark Studios..." required></textarea>
+              </div>
+
+              <input type="hidden" name="_subject" value="New job application from Shark Studios careers page">
+
+              <button type="submit" class="btn-primary form-submit">
+                Submit application <span class="btn-arrow">→</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 · Process -->
+    <section id="process" class="section-pad wrap">
+      <div class="sec-head reveal">
+        <div>
+          <span class="sec-badge">03 Our Process</span>
+          <h2 class="sec-title serif">How we hire.</h2>
+        </div>
+        <p class="sec-note">Simple, transparent, and focused on getting to know who you are.</p>
+      </div>
+
+      <div class="timeline-container reveal">
+        <div class="timeline-roadmap">
+          <div class="timeline-step active" data-step="1">
+            <div class="step-num">01</div>
+            <div class="step-content">
+              <h3 class="serif">Application</h3>
+              <p>Send us your portfolio, resume, and tell us why you're interested. We review everything personally.</p>
+            </div>
+          </div>
+
+          <div class="timeline-step" data-step="2">
+            <div class="step-num">02</div>
+            <div class="step-content">
+              <h3 class="serif">Chat</h3>
+              <p>A casual conversation about your background, what excites you, and what you're looking for.</p>
+            </div>
+          </div>
+
+          <div class="timeline-step" data-step="3">
+            <div class="step-num">03</div>
+            <div class="step-content">
+              <h3 class="serif">Small project</h3>
+              <p>We give you a real work sample (paid) to see how you solve problems. It's a way to work together before committing.</p>
+            </div>
+          </div>
+
+          <div class="timeline-step" data-step="4">
+            <div class="step-num">04</div>
+            <div class="step-content">
+              <h3 class="serif">Final discussion</h3>
+              <p>We talk compensation, team dynamics, and what success looks like. No surprises.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="wrap">
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <a href="index.html" class="brand-mark">
+            <div class="brand-icon-wrap">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M2 12C6 6 12 4 22 8C18 10 18 14 22 16C12 20 6 18 2 12Z" fill="currentColor" />
+              </svg>
+            </div>
+            <div class="brand-text">
+              <span class="brand-name serif">Shark Studios</span>
+            </div>
+          </a>
+          <p class="foot-tagline">Creative · Digital · Growth</p>
+        </div>
+
+        <div class="foot-links">
+          <a href="index.html#services">Services</a>
+          <a href="index.html#workflow">Workflow</a>
+          <a href="index.html#work">Work</a>
+          <a href="index.html#reviews">Reviews</a>
+          <a href="careers.html">Careers</a>
+          <a href="index.html#contact">Contact</a>
+        </div>
+      </div>
+
+      <div class="foot-bottom">
+        <span>© 2026 Shark Studios. All rights reserved.</span>
+        <span>Single point of contact for all digital builds.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Clean, Small, Premium Floating AI Chatbot Launcher -->
+  <div class="floating-chatbot" id="chatbotLauncher">
+    <a href="#chatbot" id="sharkChatbotBtn" aria-label="AI Chat Assistant" title="Shark Studios AI Chatbot">
+      <div class="chatbot-icon-inner">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+          <path d="M9 10h.01M12 10h.01M15 10h.01" stroke-width="2.5"/>
+        </svg>
+      </div>
+      <span class="chatbot-tooltip">Ask Shark AI</span>
+    </a>
+  </div>
+
+  <!-- Chatbase Website Widget -->
+  <script>
+    (function(){if(!window.chatbase||window.chatbase("getState")!=="initialized"){window.chatbase=(...arguments)=>{if(!window.chatbase.q){window.chatbase.q=[]}window.chatbase.q.push(arguments)};window.chatbase=new Proxy(window.chatbase,{get(target,prop){if(prop==="q"){return target.q}return(...args)=>target(prop,...args)}})}const onLoad=function(){const script=document.createElement("script");script.src="https://www.chatbase.co/embed.min.js";script.id="e3RgiwPEg1EXTMrMQxJWk";script.domain="www.chatbase.co";document.body.appendChild(script)};if(document.readyState==="complete"){onLoad()}else{window.addEventListener("load",onLoad)}})();
+  </script>
+
+  <script src="main.js"></script>
+</body>
+
+</html>

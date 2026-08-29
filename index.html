@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shark Studios · Creative · Digital · Growth</title>
+  <meta name="description"
+    content="Shark Studios: staff augmentation, custom software, web & full-stack development, UI/UX design, branding, and video editing under one roof.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="shortcut icon" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Strivers-Style Opening Curtain Transition -->
+  <div class="page-loader" id="pageLoader" aria-hidden="true">
+    <div class="loader-inner">
+      <div class="loader-mark">
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M2 12C6 6 12 4 22 8C18 10 18 14 22 16C12 20 6 18 2 12Z" fill="#4fb89e" />
+        </svg>
+      </div>
+      <div class="loader-text mono">SHARK STUDIOS</div>
+      <div class="loader-line"><div class="loader-progress"></div></div>
+    </div>
+  </div>
+
+  <!-- Ambient background lighting -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+    <div class="ambient-orb orb-3"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <!-- Header & Navigation -->
+  <header id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="brand-mark" aria-label="Shark Studios Home">
+        <div class="brand-icon-wrap">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M2 12C6 6 12 4 22 8C18 10 18 14 22 16C12 20 6 18 2 12Z" fill="currentColor" />
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name serif">Shark Studios</span>
+          <span class="brand-tag">Creative · Digital · Growth</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="#services">Services</a>
+        <a href="#workflow">Workflow</a>
+        <a href="#work">Work</a>
+        <a href="#reviews">Reviews</a>
+        <a href="careers.html">Careers</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn-secondary">Hire us</a>
+        <a href="https://cal.com/shariq-qayyum-84gdpp/30min" target="_blank" rel="noopener noreferrer"
+          class="btn-primary">Book a call <span class="btn-arrow">→</span></a>
+      </div>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false"
+        aria-controls="mobileNav">
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+    <div class="mobile-nav-backdrop" id="mobileNavBackdrop"></div>
+    <div class="mobile-nav-inner">
+      <div class="mobile-nav-links">
+        <a href="#services" class="mobile-nav-link"><span class="nav-num">01</span>Services</a>
+        <a href="#workflow" class="mobile-nav-link"><span class="nav-num">02</span>Workflow</a>
+        <a href="#work" class="mobile-nav-link"><span class="nav-num">03</span>Work</a>
+        <a href="#reviews" class="mobile-nav-link"><span class="nav-num">04</span>Reviews</a>
+        <a href="careers.html" class="mobile-nav-link"><span class="nav-num">05</span>Careers</a>
+      </div>
+      <div class="mobile-nav-actions">
+        <a href="#contact" class="btn-secondary">Hire us</a>
+        <a href="https://cal.com/shariq-qayyum-84gdpp/30min" target="_blank" rel="noopener noreferrer"
+          class="btn-primary">Book a call <span class="btn-arrow">→</span></a>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- Hero Section (Visible Strivers-Style Cascading Line Unmasking) -->
+    <section class="hero wrap" id="heroSection">
+      <div class="hero-content">
+        <h1 class="hero-headline serif">
+          <span class="line-mask"><span class="line-inner line-1">We build the <em>digital</em></span></span>
+          <span class="line-mask"><span class="line-inner line-2">side of your business.</span></span>
+        </h1>
+
+        <div class="hero-sub hero-animated-item">
+          <p>Shark Studios is a specialized team of engineers, designers, and video editors who integrate seamlessly with
+            your organization. We provide staff augmentation, full product development, branding, and video production
+            services. All delivered through a single point of contact for streamlined collaboration.</p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn-primary">Hire us <span class="btn-arrow">→</span></a>
+            <a href="https://cal.com/shariq-qayyum-84gdpp/30min" target="_blank" rel="noopener noreferrer"
+              class="btn-secondary">Book a 30-min call</a>
+          </div>
+        </div>
+
+        <div class="stat-strip hero-animated-item">
+          <div class="stat-item">
+            <div class="stat-num serif"><span class="counter" data-target="5">5</span><span class="stat-plus">+</span></div>
+            <div class="stat-label">Projects delivered</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num serif"><span class="counter" data-target="12">12</span></div>
+            <div class="stat-label">Embedded specialists</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num serif"><span class="counter" data-target="6">6</span></div>
+            <div class="stat-label">Service lines</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num serif"><span class="counter" data-target="1">1</span></div>
+            <div class="stat-label">Point of contact</div>
+          </div>
+        </div>
+
+        <!-- Scroll explore indicator -->
+        <div class="hero-scroll-indicator hero-animated-item" id="heroScrollIndicator">
+          <a href="#services" aria-label="Scroll to explore services">
+            <span class="scroll-label">Scroll to explore</span>
+            <div class="scroll-mouse">
+              <span class="scroll-dot"></span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Single Continuous High-End Horizontal Marquee -->
+    <div class="marquee-section" aria-hidden="true">
+      <div class="marquee-track">
+        <span class="marquee-item">Staff Augmentation<span class="marquee-dot">✦</span></span>
+        <span class="marquee-item">Custom Software<span class="marquee-dot">✦</span></span>
+        <span class="marquee-item">Web &amp; Full-Stack Dev<span class="marquee-dot">✦</span></span>
+        <span class="marquee-item">UI/UX Design<span class="marquee-dot">✦</span></span>
+        <span class="marquee-item">Branding<span class="marquee-dot">✦</span></span>
+        <span class="marquee-item">Video Editing<span class="marquee-dot">✦</span></span>
+        <span class="marquee-item">One team · Zero handoffs<span class="marquee-dot">✦</span></span>
+        <!-- Continuous loop duplicates -->
+        <span class="marquee-item">Staff Augmentation<span class="marquee-dot">✦</span></span>
+        <span class="marquee-item">Custom Software<span class="marquee-dot">✦</span></span>
+        <span class="marquee-item">Web &amp; Full-Stack Dev<span class="marquee-dot">✦</span></span>
+        <span class="marquee-item">UI/UX Design<span class="marquee-dot">✦</span></span>
+        <span class="marquee-item">Branding<span class="marquee-dot">✦</span></span>
+        <span class="marquee-item">Video Editing<span class="marquee-dot">✦</span></span>
+        <span class="marquee-item">One team · Zero handoffs<span class="marquee-dot">✦</span></span>
+      </div>
+    </div>
+
+    <!-- 01 · Services Section (3 Rows × 2 Columns with Minimal, Cohesive Visual Illustrations and NO numbers) -->
+    <section id="services" class="section-pad wrap">
+      <div class="sec-head reveal">
+        <div>
+          <span class="sec-badge">01 Services</span>
+          <h2 class="sec-title serif">Everything under one roof, run by one team.</h2>
+        </div>
+        <p class="sec-note">Six specialized service lines, all managed by one team. We eliminate handoffs between agencies
+          and maintain continuity of your project context from start to finish.</p>
+      </div>
+
+      <!-- Exactly 3 rows × 2 columns grid -->
+      <div class="services-grid-2col stagger-grid">
+        <!-- 1. Staff Augmentation -->
+        <div class="service-card stagger-card">
+          <div class="service-visual-container">
+            <!-- Cohesive minimal visual for Team & Embedded Specialists -->
+            <div class="service-art art-team">
+              <svg viewBox="0 0 280 90" fill="none" class="service-art-svg" xmlns="http://www.w3.org/2000/svg">
+                <rect x="10" y="15" width="260" height="60" rx="8" fill="rgba(15, 21, 20, 0.6)" stroke="rgba(79, 184, 158, 0.25)"/>
+                <!-- Team Node 1 -->
+                <circle cx="50" cy="45" r="14" fill="rgba(79, 184, 158, 0.12)" stroke="#4fb89e" stroke-width="1.5"/>
+                <path d="M44 49c0-3.3 2.7-6 6-6s6 2.7 6 6" stroke="#4fb89e" stroke-width="1.4" stroke-linecap="round"/>
+                <circle cx="50" cy="38" r="3.2" fill="#4fb89e"/>
+                <!-- Connection Path -->
+                <path d="M64 45h32" stroke="rgba(79, 184, 158, 0.4)" stroke-dasharray="3 3"/>
+                <!-- Team Node 2 (Lead) -->
+                <circle cx="112" cy="45" r="16" fill="rgba(79, 184, 158, 0.2)" stroke="#38d39f" stroke-width="1.8"/>
+                <path d="M105 50c0-3.8 3.1-7 7-7s7 3.2 7 7" stroke="#38d39f" stroke-width="1.5" stroke-linecap="round"/>
+                <circle cx="112" cy="37" r="3.5" fill="#38d39f"/>
+                <!-- Connection Path -->
+                <path d="M128 45h32" stroke="rgba(79, 184, 158, 0.4)" stroke-dasharray="3 3"/>
+                <!-- Team Node 3 -->
+                <circle cx="176" cy="45" r="14" fill="rgba(79, 184, 158, 0.12)" stroke="#4fb89e" stroke-width="1.5"/>
+                <path d="M170 49c0-3.3 2.7-6 6-6s6 2.7 6 6" stroke="#4fb89e" stroke-width="1.4" stroke-linecap="round"/>
+                <circle cx="176" cy="38" r="3.2" fill="#4fb89e"/>
+                <!-- Status tag -->
+                <rect x="205" y="37" width="52" height="16" rx="8" fill="rgba(79, 184, 158, 0.15)"/>
+                <circle cx="214" cy="45" r="2.5" fill="#38d39f"/>
+                <line x1="222" y1="45" x2="248" y2="45" stroke="#4fb89e" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+          </div>
+          <div class="service-body">
+            <h3 class="card-title serif">Staff Augmentation</h3>
+            <p class="card-desc">Senior engineers and designers who integrate directly into your existing team, tools, and
+              development processes with minimal onboarding requirements.</p>
+          </div>
+        </div>
+
+        <!-- 2. Custom Software -->
+        <div class="service-card stagger-card">
+          <div class="service-visual-container">
+            <!-- Cohesive minimal visual for Custom Software / Product Engine -->
+            <div class="service-art art-software">
+              <svg viewBox="0 0 280 90" fill="none" class="service-art-svg" xmlns="http://www.w3.org/2000/svg">
+                <rect x="10" y="15" width="260" height="60" rx="8" fill="rgba(15, 21, 20, 0.6)" stroke="rgba(79, 184, 158, 0.25)"/>
+                <!-- Modular Component Blocks -->
+                <rect x="26" y="28" width="64" height="34" rx="4" fill="rgba(79, 184, 158, 0.08)" stroke="rgba(79, 184, 158, 0.3)"/>
+                <rect x="34" y="35" width="30" height="4" rx="2" fill="#4fb89e"/>
+                <rect x="34" y="44" width="48" height="3" rx="1.5" fill="rgba(255, 255, 255, 0.2)"/>
+                <rect x="34" y="50" width="36" height="3" rx="1.5" fill="rgba(255, 255, 255, 0.2)"/>
+                <!-- Pipeline Arrow -->
+                <path d="M96 45h18" stroke="#4fb89e" stroke-width="1.5" stroke-linecap="round"/>
+                <path d="M110 41l4 4-4 4" stroke="#4fb89e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <!-- Core Architecture Node -->
+                <rect x="120" y="28" width="64" height="34" rx="4" fill="rgba(79, 184, 158, 0.16)" stroke="#38d39f"/>
+                <rect x="128" y="35" width="24" height="4" rx="2" fill="#38d39f"/>
+                <rect x="128" y="44" width="48" height="3" rx="1.5" fill="rgba(255, 255, 255, 0.3)"/>
+                <circle cx="168" cy="37" r="3" fill="#38d39f"/>
+                <!-- Pipeline Arrow -->
+                <path d="M190 45h18" stroke="#4fb89e" stroke-width="1.5" stroke-linecap="round"/>
+                <path d="M204 41l4 4-4 4" stroke="#4fb89e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <!-- Cloud/Output Box -->
+                <rect x="214" y="28" width="44" height="34" rx="4" fill="rgba(79, 184, 158, 0.08)" stroke="rgba(79, 184, 158, 0.3)"/>
+                <circle cx="236" cy="45" r="7" stroke="#4fb89e" stroke-width="1.5"/>
+              </svg>
+            </div>
+          </div>
+          <div class="service-body">
+            <h3 class="card-title serif">Custom Software</h3>
+            <p class="card-desc">Internal tools and SaaS products built to your exact spec.</p>
+          </div>
+        </div>
+
+        <!-- 3. Web & Full-Stack Dev -->
+        <div class="service-card stagger-card">
+          <div class="service-visual-container">
+            <!-- Cohesive minimal visual for Responsive Web Architecture -->
+            <div class="service-art art-web">
+              <svg viewBox="0 0 280 90" fill="none" class="service-art-svg" xmlns="http://www.w3.org/2000/svg">
+                <rect x="10" y="15" width="260" height="60" rx="8" fill="rgba(15, 21, 20, 0.6)" stroke="rgba(79, 184, 158, 0.25)"/>
+                <!-- Browser Window Frame -->
+                <rect x="26" y="25" width="160" height="42" rx="4" fill="rgba(79, 184, 158, 0.06)" stroke="rgba(79, 184, 158, 0.4)"/>
+                <line x1="26" y1="33" x2="186" y2="33" stroke="rgba(79, 184, 158, 0.2)"/>
+                <circle cx="33" cy="29" r="1.5" fill="#ef4444" opacity="0.8"/>
+                <circle cx="39" cy="29" r="1.5" fill="#eab308" opacity="0.8"/>
+                <circle cx="45" cy="29" r="1.5" fill="#4fb89e" opacity="0.8"/>
+                <rect x="34" y="39" width="40" height="4" rx="1.5" fill="#4fb89e"/>
+                <rect x="34" y="47" width="60" height="3" rx="1" fill="rgba(255, 255, 255, 0.2)"/>
+                <rect x="34" y="53" width="45" height="3" rx="1" fill="rgba(255, 255, 255, 0.2)"/>
+                <rect x="110" y="38" width="66" height="20" rx="2" fill="rgba(79, 184, 158, 0.15)" stroke="rgba(79, 184, 158, 0.3)"/>
+                <!-- Mobile Companion Device Frame -->
+                <rect x="202" y="22" width="52" height="48" rx="6" fill="rgba(15, 21, 20, 0.9)" stroke="#38d39f" stroke-width="1.2"/>
+                <rect x="210" y="29" width="36" height="3" rx="1.5" fill="#38d39f"/>
+                <rect x="210" y="36" width="36" height="24" rx="2" fill="rgba(79, 184, 158, 0.1)"/>
+              </svg>
+            </div>
+          </div>
+          <div class="service-body">
+            <h3 class="card-title serif">Web &amp; Full-Stack Dev</h3>
+            <p class="card-desc">Marketing sites to complex web apps, frontend to backend.</p>
+          </div>
+        </div>
+
+        <!-- 4. UI/UX Design -->
+        <div class="service-card stagger-card">
+          <div class="service-visual-container">
+            <!-- Cohesive minimal visual for Interface & Vector Artboard -->
+            <div class="service-art art-design">
+              <svg viewBox="0 0 280 90" fill="none" class="service-art-svg" xmlns="http://www.w3.org/2000/svg">
+                <rect x="10" y="15" width="260" height="60" rx="8" fill="rgba(15, 21, 20, 0.6)" stroke="rgba(79, 184, 158, 0.25)"/>
+                <!-- Artboard Frame with Precision Vector Curve -->
+                <rect x="26" y="24" width="228" height="42" rx="4" fill="rgba(79, 184, 158, 0.04)" stroke="rgba(79, 184, 158, 0.2)" stroke-dasharray="3 3"/>
+                <!-- Bezier Curve Path -->
+                <path d="M40 55 C 90 20, 150 70, 200 35" stroke="#4fb89e" stroke-width="2" stroke-linecap="round"/>
+                <!-- Vector Handle Line 1 -->
+                <line x1="40" y1="55" x2="80" y2="28" stroke="rgba(79, 184, 158, 0.4)" stroke-width="1"/>
+                <circle cx="80" cy="28" r="2.5" fill="#38d39f"/>
+                <!-- Anchor 1 -->
+                <rect x="37" y="52" width="6" height="6" fill="#070a0a" stroke="#4fb89e" stroke-width="1.5"/>
+                <!-- Anchor 2 with Vector Handles -->
+                <line x1="160" y1="55" x2="200" y2="35" stroke="rgba(79, 184, 158, 0.4)" stroke-width="1"/>
+                <circle cx="160" cy="55" r="2.5" fill="#38d39f"/>
+                <rect x="197" y="32" width="6" height="6" fill="#070a0a" stroke="#4fb89e" stroke-width="1.5"/>
+                <!-- Coordinate / Dimension Tag -->
+                <rect x="215" y="34" width="30" height="14" rx="2" fill="rgba(79, 184, 158, 0.15)"/>
+                <circle cx="222" cy="41" r="1.5" fill="#38d39f"/>
+                <line x1="228" y1="41" x2="240" y2="41" stroke="#4fb89e" stroke-width="1.5"/>
+              </svg>
+            </div>
+          </div>
+          <div class="service-body">
+            <h3 class="card-title serif">UI/UX Design</h3>
+            <p class="card-desc">Interfaces designed around how people actually use the product.</p>
+          </div>
+        </div>
+
+        <!-- 5. Branding -->
+        <div class="service-card stagger-card">
+          <div class="service-visual-container">
+            <!-- Cohesive minimal visual for Brand System & Identity Grid -->
+            <div class="service-art art-branding">
+              <svg viewBox="0 0 280 90" fill="none" class="service-art-svg" xmlns="http://www.w3.org/2000/svg">
+                <rect x="10" y="15" width="260" height="60" rx="8" fill="rgba(15, 21, 20, 0.6)" stroke="rgba(79, 184, 158, 0.25)"/>
+                <!-- Geometric Brand Symbol -->
+                <circle cx="54" cy="45" r="18" fill="rgba(79, 184, 158, 0.15)" stroke="#38d39f" stroke-width="1.5"/>
+                <polygon points="54 34 64 51 44 51" fill="none" stroke="#4fb89e" stroke-width="1.5"/>
+                <circle cx="54" cy="45" r="3" fill="#38d39f"/>
+                <!-- Typography Specimen Guide -->
+                <text x="88" y="42" fill="#f4f7f6" font-family="Fraunces, serif" font-size="14" font-weight="500">Shark Aa</text>
+                <text x="88" y="56" fill="rgba(244, 247, 246, 0.4)" font-family="Inter, sans-serif" font-size="9" letter-spacing="1">PRIMARY TYPE</text>
+                <!-- Color Token Swatches -->
+                <rect x="190" y="35" width="16" height="20" rx="3" fill="#4fb89e"/>
+                <rect x="210" y="35" width="16" height="20" rx="3" fill="#236354"/>
+                <rect x="230" y="35" width="16" height="20" rx="3" fill="#0f1514" stroke="rgba(79, 184, 158, 0.4)"/>
+              </svg>
+            </div>
+          </div>
+          <div class="service-body">
+            <h3 class="card-title serif">Branding</h3>
+            <p class="card-desc">Identity systems that hold up past the pitch deck.</p>
+          </div>
+        </div>
+
+        <!-- 6. Video Editing -->
+        <div class="service-card stagger-card">
+          <div class="service-visual-container">
+            <!-- Cohesive minimal visual for Cinematic Video Studio & Timeline -->
+            <div class="service-art art-video">
+              <svg viewBox="0 0 280 90" fill="none" class="service-art-svg" xmlns="http://www.w3.org/2000/svg">
+                <rect x="10" y="15" width="260" height="60" rx="8" fill="rgba(15, 21, 20, 0.6)" stroke="rgba(79, 184, 158, 0.25)"/>
+                <!-- Video Screen Canvas -->
+                <rect x="26" y="26" width="60" height="38" rx="3" fill="rgba(79, 184, 158, 0.12)" stroke="rgba(79, 184, 158, 0.4)"/>
+                <polygon points="52 41 62 45 52 49" fill="#38d39f"/>
+                <!-- Dual Timeline Track -->
+                <rect x="96" y="28" width="154" height="14" rx="3" fill="rgba(79, 184, 158, 0.08)"/>
+                <rect x="102" y="31" width="50" height="8" rx="2" fill="rgba(79, 184, 158, 0.4)"/>
+                <rect x="156" y="31" width="40" height="8" rx="2" fill="#4fb89e"/>
+                <rect x="200" y="31" width="44" height="8" rx="2" fill="rgba(79, 184, 158, 0.3)"/>
+                <!-- Audio Wave Track -->
+                <rect x="96" y="48" width="154" height="14" rx="3" fill="rgba(79, 184, 158, 0.05)"/>
+                <path d="M102 55h4 M110 52v6 M116 50v10 M122 53v4 M128 49v12 M134 52v6 M140 54v2 M146 51v8 M152 49v12 M158 53v4 M164 50v10 M170 52v6 M176 54v2 M182 50v10 M188 48v14 M194 52v6 M200 55h4" stroke="#38d39f" stroke-width="1.5" stroke-linecap="round"/>
+                <!-- Playhead Scrubber -->
+                <line x1="172" y1="24" x2="172" y2="66" stroke="#38d39f" stroke-width="1.5"/>
+                <polygon points="172 26 169 22 175 22" fill="#38d39f"/>
+              </svg>
+            </div>
+          </div>
+          <div class="service-body">
+            <h3 class="card-title serif">Video Editing</h3>
+            <p class="card-desc">Product demos, launch trailers, and social cutdowns edited to hold attention.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Distinct Unlimited Video Editing Offer -->
+      <div class="promo-strip reveal">
+        <div class="promo-left">
+          <span class="promo-eyebrow">Limited Offer: Video Editing</span>
+          <h3 class="serif promo-title">Unlimited video editing, <em>flat monthly rate.</em></h3>
+          <p class="promo-desc">Product demos, ads, social cutdowns and launch trailers. One subscription, no per-project invoicing.</p>
+        </div>
+        <div class="promo-right">
+          <div class="promo-price-box">
+            <div class="promo-price"><span class="promo-currency">$</span>499<span class="promo-per">/month</span></div>
+          </div>
+          <a href="#contact" class="btn-primary">Claim this rate <span class="btn-arrow">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 · Process & Workflow Section (Interactive 4 Stages with Smooth Progression Line) -->
+    <section id="workflow" class="section-pad wrap">
+      <div class="sec-head reveal">
+        <div>
+          <span class="sec-badge">02 Process</span>
+          <h2 class="sec-title serif">Four stages. No surprises at the end.</h2>
+        </div>
+        <p class="sec-note">A transparent, milestone-driven delivery process designed to eliminate guesswork and keep you
+          informed every single week.</p>
+      </div>
+
+      <div class="timeline-container reveal">
+        <!-- Connecting animated progress beam -->
+        <div class="timeline-progress-track" aria-hidden="true">
+          <div class="timeline-progress-bar" id="timelineProgressBar"></div>
+        </div>
+
+        <div class="timeline-roadmap">
+          <div class="timeline-step active" data-step="1">
+            <div class="step-num">01</div>
+            <div class="step-content">
+              <h3 class="serif">Discover</h3>
+              <p>We comprehensively map your goals, constraints, and timeline through a single strategic scoping call,
+                eliminating lengthy discovery phases.</p>
+            </div>
+          </div>
+
+          <div class="timeline-step" data-step="2">
+            <div class="step-num">02</div>
+            <div class="step-content">
+              <h3 class="serif">Design</h3>
+              <p>Wireframes and prototypes you can react to before a single line of production code gets written.</p>
+            </div>
+          </div>
+
+          <div class="timeline-step" data-step="3">
+            <div class="step-num">03</div>
+            <div class="step-content">
+              <h3 class="serif">Build</h3>
+              <p>Weekly demos, not monthly status decks so you always know exactly where the build stands.</p>
+            </div>
+          </div>
+
+          <div class="timeline-step" data-step="4">
+            <div class="step-num">04</div>
+            <div class="step-content">
+              <h3 class="serif">Deliver</h3>
+              <p>Launch support plus 30 days of post-ship fixes included, no extra invoice.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 · Selected Work Section -->
+    <section id="work" class="section-pad wrap">
+      <div class="sec-head reveal">
+        <div>
+          <span class="sec-badge">03 Selected Work</span>
+          <h2 class="sec-title serif">A few things we've shipped recently.</h2>
+        </div>
+        <p class="sec-note">Real production software, high-impact branding, and full-stack applications shipped for
+          ambitious companies.</p>
+      </div>
+
+      <div class="work-grid stagger-cases">
+        <!-- Case 1: Fintech Dashboard -->
+        <div class="case-card stagger-card">
+          <div class="case-visual">
+            <div class="case-canvas canvas-fintech">
+              <div class="mockup-frame">
+                <div class="mockup-bar">
+                  <div class="mockup-dots">
+                    <span></span><span></span><span></span>
+                  </div>
+                  <div class="mockup-tag">payflow · analytics</div>
+                </div>
+                <div class="mockup-fintech-view">
+                  <div class="fintech-chart-line">
+                    <svg viewBox="0 0 240 60" fill="none" class="chart-svg">
+                      <path d="M0 45 Q 30 25, 60 35 T 120 18 T 180 28 T 240 8" stroke="#4fb89e" stroke-width="2" stroke-linecap="round"/>
+                      <path d="M0 45 Q 30 25, 60 35 T 120 18 T 180 28 T 240 8 L 240 60 L 0 60 Z" fill="rgba(79, 184, 158, 0.12)"/>
+                    </svg>
+                  </div>
+                  <div class="fintech-bars">
+                    <span style="height: 40%;"></span>
+                    <span style="height: 65%;"></span>
+                    <span style="height: 85%;"></span>
+                    <span style="height: 55%;"></span>
+                    <span style="height: 100%;"></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="case-body">
+            <div class="case-header">
+              <h3 class="case-title serif">Fintech Dashboard</h3>
+              <span class="case-tag">Full-Stack · UI/UX</span>
+            </div>
+            <p class="case-desc">Full-stack build + UI/UX for a fast-growing payments infrastructure startup.</p>
+          </div>
+        </div>
+
+        <!-- Case 2: Nova Skincare -->
+        <div class="case-card stagger-card">
+          <div class="case-visual">
+            <div class="case-canvas canvas-nova">
+              <div class="mockup-frame">
+                <div class="mockup-bar">
+                  <div class="mockup-dots">
+                    <span></span><span></span><span></span>
+                  </div>
+                  <div class="mockup-tag">cinematic · reel</div>
+                </div>
+                <div class="mockup-video-view">
+                  <div class="video-play-btn">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="#070a0a"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                  </div>
+                  <div class="video-timeline-mock">
+                    <div class="video-bar-fill"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="case-body">
+            <div class="case-header">
+              <h3 class="case-title serif">Nova Skincare</h3>
+              <span class="case-tag">Rebrand · Launch Video</span>
+            </div>
+            <p class="case-desc">Complete brand identity revamp and cinematic product launch campaign.</p>
+          </div>
+        </div>
+
+        <!-- Case 3: Logistics SaaS -->
+        <div class="case-card stagger-card">
+          <div class="case-visual">
+            <div class="case-canvas canvas-logistics">
+              <div class="mockup-frame">
+                <div class="mockup-bar">
+                  <div class="mockup-dots">
+                    <span></span><span></span><span></span>
+                  </div>
+                  <div class="mockup-tag">fleet · cloud</div>
+                </div>
+                <div class="mockup-logistics-view">
+                  <div class="logistics-grid-nodes">
+                    <div class="node-cell active"></div>
+                    <div class="node-cell"></div>
+                    <div class="node-cell active"></div>
+                    <div class="node-cell"></div>
+                    <div class="node-cell active"></div>
+                    <div class="node-cell"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="case-body">
+            <div class="case-header">
+              <h3 class="case-title serif">Logistics SaaS Platform</h3>
+              <span class="case-tag">2 Embedded Engineers</span>
+            </div>
+            <p class="case-desc">Two embedded senior software engineers handling automated dispatch, real-time tracking, and cloud scaling across 4 months of continuous delivery.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 · Client Testimonials Section -->
+    <section id="reviews" class="section-pad wrap">
+      <div class="sec-head reveal">
+        <div>
+          <span class="sec-badge">04 Client Words</span>
+          <h2 class="sec-title serif">What founders say about working with us.</h2>
+        </div>
+      </div>
+
+      <div class="reviews-wrapper reveal">
+        <div class="review-slider" id="reviewSlider">
+          <!-- Review 1 -->
+          <div class="review-slide active" data-index="0">
+            <div class="review-stars">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+              </svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+              </svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+              </svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+              </svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+              </svg>
+            </div>
+            <div class="review-quote serif">“They embedded so smoothly it felt like we'd hired in-house, just faster. The
+              transition was seamless.”</div>
+            <div class="review-author">
+              <div class="author-avatar">AK</div>
+              <div class="author-info">
+                <h4>Amara K.</h4>
+                <p>Founder, Loop Logistics</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Review 2 -->
+          <div class="review-slide" data-index="1">
+            <div class="review-stars">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+              </svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+              </svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+              </svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+              </svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+              </svg>
+            </div>
+            <div class="review-quote serif">“The rebrand and the launch video came from the same team. Everything matched
+              perfectly, and nothing felt disjointed or stitched together.”</div>
+            <div class="review-author">
+              <div class="author-avatar">DR</div>
+              <div class="author-info">
+                <h4>Daniel R.</h4>
+                <p>CEO, Nova Skincare</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Review 3 -->
+          <div class="review-slide" data-index="2">
+            <div class="review-stars">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+              </svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+              </svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+              </svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+              </svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+              </svg>
+            </div>
+            <div class="review-quote serif">“Weekly demos meant zero surprises. We knew exactly where the project stood every
+              single week, and communication was transparent throughout.”</div>
+            <div class="review-author">
+              <div class="author-avatar">PM</div>
+              <div class="author-info">
+                <h4>Priya M.</h4>
+                <p>Product Lead, Finly</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-nav">
+          <div class="review-dots">
+            <button class="review-dot active" onclick="goToReview(0)" aria-label="Go to review 1"></button>
+            <button class="review-dot" onclick="goToReview(1)" aria-label="Go to review 2"></button>
+            <button class="review-dot" onclick="goToReview(2)" aria-label="Go to review 3"></button>
+          </div>
+          <div class="review-arrows">
+            <button class="arrow-btn" onclick="prevReview()" aria-label="Previous review">←</button>
+            <button class="arrow-btn" onclick="nextReview()" aria-label="Next review">→</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 · Book a Call -->
+    <section id="booking" class="section-pad light-section">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <div>
+            <span class="sec-badge">05 Book A Call</span>
+            <h2 class="sec-title serif">Grab 30 minutes on our calendar.</h2>
+          </div>
+          <p class="sec-note">No sales pitch. Just a scoping conversation to see if we're a fit.</p>
+        </div>
+        <div class="booking-box reveal">
+          <div class="booking-hint mono">Pick a time that works for you.</div>
+          <a href="https://cal.com/shariq-qayyum-84gdpp/30min" target="_blank" rel="noopener noreferrer" class="btn-dark">Book a 30-min call →</a>
+          <a href="#contact" class="btn-dark-outline">Or send an inquiry instead →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 · Contact / Hire Shark Studios -->
+    <section id="contact" class="section-pad wrap">
+      <div class="sec-head reveal">
+        <div>
+          <span class="sec-badge">06 Contact</span>
+          <h2 class="sec-title serif">Hire Shark Studios</h2>
+        </div>
+        <p class="sec-note">Tell us what you're building. We reply within one business day.</p>
+      </div>
+      <form class="form-grid reveal" action="https://formspree.io/f/mbgrgzlo" method="POST">
+        <div class="field"><label for="name">Name</label><input id="name" name="name" type="text" placeholder="Your name" required></div>
+        <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" placeholder="you@company.com" required></div>
+        <div class="field"><label for="service">Service needed</label>
+          <select id="service" name="service">
+            <option>Staff Augmentation</option>
+            <option>Custom Software</option>
+            <option>Web / Full-Stack Development</option>
+            <option>UI/UX Design</option>
+            <option>Branding</option>
+            <option>Video Editing</option>
+            <option>Virtual Assistance</option>
+          </select>
+        </div>
+        <div class="field"><label for="budget">Budget range</label><input id="budget" name="budget" type="text" placeholder="e.g. $1k–$15k"></div>
+        <div class="field full"><label for="message">Project details</label><textarea id="message" name="message" rows="3" placeholder="What are you looking to build?" required></textarea></div>
+        <input type="hidden" name="_subject" value="New inquiry from Shark Studios website">
+        <div class="field full" style="border-bottom:none; padding-top:26px;">
+          <button type="submit" class="btn-fill" style="border:none; cursor:pointer;">Send inquiry →</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="wrap">
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <a href="index.html" class="brand-mark">
+            <div class="brand-icon-wrap">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M2 12C6 6 12 4 22 8C18 10 18 14 22 16C12 20 6 18 2 12Z" fill="currentColor" />
+              </svg>
+            </div>
+            <div class="brand-text">
+              <span class="brand-name serif">Shark Studios</span>
+            </div>
+          </a>
+          <p class="foot-tagline">Creative · Digital · Growth</p>
+        </div>
+
+        <div class="foot-links">
+          <a href="#services">Services</a>
+          <a href="#workflow">Workflow</a>
+          <a href="#work">Work</a>
+          <a href="#reviews">Reviews</a>
+          <a href="careers.html">Careers</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+
+      <div class="foot-bottom">
+        <span>© 2026 Shark Studios. All rights reserved.</span>
+        <span>Single point of contact for all digital builds.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Clean, Small, Premium Floating AI Chatbot Launcher -->
+  <div class="floating-chatbot" id="chatbotLauncher">
+    <a href="#chatbot" id="sharkChatbotBtn" aria-label="AI Chat Assistant" title="Shark Studios AI Chatbot">
+      <div class="chatbot-icon-inner">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+          <path d="M9 10h.01M12 10h.01M15 10h.01" stroke-width="2.5"/>
+        </svg>
+      </div>
+      <span class="chatbot-tooltip">Ask Shark AI</span>
+    </a>
+  </div>
+
+  <!-- Ambient Cursor Spotlight -->
+  <div class="cursor-spotlight" id="cursorSpotlight" aria-hidden="true"></div>
+
+  <!-- Chatbase Website Widget -->
+  <script>
+    (function(){if(!window.chatbase||window.chatbase("getState")!=="initialized"){window.chatbase=(...arguments)=>{if(!window.chatbase.q){window.chatbase.q=[]}window.chatbase.q.push(arguments)};window.chatbase=new Proxy(window.chatbase,{get(target,prop){if(prop==="q"){return target.q}return(...args)=>target(prop,...args)}})}const onLoad=function(){const script=document.createElement("script");script.src="https://www.chatbase.co/embed.min.js";script.id="e3RgiwPEg1EXTMrMQxJWk";script.domain="www.chatbase.co";document.body.appendChild(script)};if(document.readyState==="complete"){onLoad()}else{window.addEventListener("load",onLoad)}})();
+  </script>
+
+  <script src="main.js"></script>
+</body>
+
+</html>
